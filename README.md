@@ -4,7 +4,14 @@ Turns raw retail transactions into a complete, reviewable marketing plan:
 customer segments, product recommendations, 10 campaigns with AI-written copy,
 ad images, target audience lists, and a Streamlit dashboard to explore it all.
 
-**Dataset:** UCI *Online Retail* (`data/Online Retail.xlsx`), about 392K cleaned transactions and 4,338 customers.
+## Dataset
+
+The project uses the **Online Retail** dataset from the UCI Machine Learning Repository: https://archive.ics.uci.edu/dataset/352/online+retail
+
+- Real transactions of a UK-based, non-store online retailer that mainly sells all-occasion gifts (many customers are wholesalers).
+- Period: 01/12/2010 to 09/12/2011, 541,909 raw rows. After cleaning, about 392K transactions and 4,338 customers remain.
+- Stored locally as `data/Online Retail.xlsx`.
+- Source paper: Daqing Chen, Sai Laing Sain and Kun Guo (2012), *Journal of Database Marketing and Customer Strategy Management*, Vol. 19, No. 3.
 
 ## How it works
 
