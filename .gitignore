@@ -1,0 +1,17 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Large regenerable files (created by src/data_cleaning.py)
+outputs/cleaned_retail.csv

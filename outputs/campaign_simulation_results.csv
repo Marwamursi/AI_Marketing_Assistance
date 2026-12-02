@@ -1,0 +1,11 @@
+Campaign_ID,Campaign_Name,Target_Segment,Channel,Targeted_Customers,Reached_Customers,Opened_Messages,Clicks,Conversions,Reach_Rate,Open_Rate,Click_Through_Rate,Conversion_Rate,Estimated_Average_Order_Value,Estimated_Revenue,Result_Type
+C01,VIP Early Access,High Value Customers,Email,713,674,178,22,1,94.53,26.41,3.26,4.55,623.81,623.81,Simulated
+C02,Loyalty Tier Program,High Value Customers,Email and account page,713,616,186,21,2,86.4,30.19,3.41,9.52,623.81,1247.62,Simulated
+C03,Refer-a-Business Program,High Value Customers,Email and social media,713,544,0,30,1,76.3,0.0,5.51,3.33,623.81,623.81,Simulated
+C04,We Miss You Offer,At-Risk Customers,Email,1622,1409,510,70,2,86.87,36.2,4.97,2.86,282.45,564.9,Simulated
+C05,Tell Us What Went Wrong,At-Risk Customers,Email,1622,1519,420,39,2,93.65,27.65,2.57,5.13,282.45,564.9,Simulated
+C06,Reminder Ads,At-Risk Customers,Paid social media ads,1622,1157,0,92,3,71.33,0.0,7.95,3.26,282.45,847.35,Simulated
+C07,Second Purchase Journey,Recent Customers,Automated email series,837,715,154,24,2,85.42,21.54,3.36,8.33,278.28,556.57,Simulated
+C08,Gift Ideas & Inspiration Guide,Recent Customers,Email and website content,837,789,263,35,2,94.27,33.33,4.44,5.71,278.28,556.57,Simulated
+C09,Smart Bundles,Regular Customers,Email and product pages,1166,1038,260,38,2,89.02,25.05,3.66,5.26,579.69,1159.37,Simulated
+C10,Seasonal Stock-Up Reminder,Regular Customers,Email and website banner,1166,991,396,58,3,84.99,39.96,5.85,5.17,579.69,1739.06,Simulated

@@ -1,0 +1,201 @@
+campaign_id,campaign_title,segment,product_code,product_name,marketing_score,image_path,generation_status,image_prompt,image_note
+C01,VIP Early Access,High Value Customers,22423,REGENCY CAKESTAND 3 TIER,0.9500486854917236,outputs/campaign_media/C01_vip_early_access.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: REGENCY CAKESTAND 3 TIER
+Campaign: VIP Early Access
+Campaign concept: early_access
+Target audience: High Value Customers
+Campaign objective: Reward top customers and increase repeat purchases of new products.
+Marketing channel: Email
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",
+C02,Loyalty Tier Program,High Value Customers,22423,REGENCY CAKESTAND 3 TIER,0.9500486854917236,outputs/campaign_media/C02_loyalty_tier_program.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: REGENCY CAKESTAND 3 TIER
+Campaign: Loyalty Tier Program
+Campaign concept: loyalty_tiers
+Target audience: High Value Customers
+Campaign objective: Build long-term loyalty by recognising cumulative spending.
+Marketing channel: Email and account page
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C03,Refer-a-Business Program,High Value Customers,22423,REGENCY CAKESTAND 3 TIER,0.9500486854917236,outputs/campaign_media/C03_refer-a-business_program.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: REGENCY CAKESTAND 3 TIER
+Campaign: Refer-a-Business Program
+Campaign concept: referral
+Target audience: High Value Customers
+Campaign objective: Turn loyal customers into acquisition channels.
+Marketing channel: Email and social media
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C04,We Miss You Offer,At-Risk Customers,85123A,WHITE HANGING HEART T-LIGHT HOLDER,0.9768757687576876,outputs/campaign_media/C04_we_miss_you_offer.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: WHITE HANGING HEART T-LIGHT HOLDER
+Campaign: We Miss You Offer
+Campaign concept: winback_offer
+Target audience: At-Risk Customers
+Campaign objective: Bring inactive customers back for one more purchase.
+Marketing channel: Email
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C05,Tell Us What Went Wrong,At-Risk Customers,85123A,WHITE HANGING HEART T-LIGHT HOLDER,0.9768757687576876,outputs/campaign_media/C05_tell_us_what_went_wrong.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: WHITE HANGING HEART T-LIGHT HOLDER
+Campaign: Tell Us What Went Wrong
+Campaign concept: feedback_survey
+Target audience: At-Risk Customers
+Campaign objective: Learn why customers stopped buying and show that we listen.
+Marketing channel: Email
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C06,Reminder Ads,At-Risk Customers,85123A,WHITE HANGING HEART T-LIGHT HOLDER,0.9768757687576876,outputs/campaign_media/C06_reminder_ads.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: WHITE HANGING HEART T-LIGHT HOLDER
+Campaign: Reminder Ads
+Campaign concept: retargeting_ads
+Target audience: At-Risk Customers
+Campaign objective: Re-engage lapsed customers outside their inbox.
+Marketing channel: Paid social media ads
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C07,Second Purchase Journey,Recent Customers,22423,REGENCY CAKESTAND 3 TIER,0.8925027836199431,outputs/campaign_media/C07_second_purchase_journey.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: REGENCY CAKESTAND 3 TIER
+Campaign: Second Purchase Journey
+Campaign concept: second_purchase
+Target audience: Recent Customers
+Campaign objective: Move new buyers from one order to a repeat order.
+Marketing channel: Automated email series
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C08,Gift Ideas & Inspiration Guide,Recent Customers,22423,REGENCY CAKESTAND 3 TIER,0.8925027836199431,outputs/campaign_media/C08_gift_ideas_inspiration_guide.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: REGENCY CAKESTAND 3 TIER
+Campaign: Gift Ideas & Inspiration Guide
+Campaign concept: product_education
+Target audience: Recent Customers
+Campaign objective: Increase product discovery for customers who just joined.
+Marketing channel: Email and website content
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C09,Smart Bundles,Regular Customers,85123A,WHITE HANGING HEART T-LIGHT HOLDER,0.7061092561308939,outputs/campaign_media/C09_smart_bundles.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: WHITE HANGING HEART T-LIGHT HOLDER
+Campaign: Smart Bundles
+Campaign concept: bundle_cross_sell
+Target audience: Regular Customers
+Campaign objective: Increase basket size by combining products that fit together.
+Marketing channel: Email and product pages
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.
+C10,Seasonal Stock-Up Reminder,Regular Customers,85123A,WHITE HANGING HEART T-LIGHT HOLDER,0.7061092561308939,outputs/campaign_media/C10_seasonal_stock-up_reminder.webp,success,"
+Create a professional e-commerce advertising image.
+
+Product: WHITE HANGING HEART T-LIGHT HOLDER
+Campaign: Seasonal Stock-Up Reminder
+Campaign concept: seasonal_push
+Target audience: Regular Customers
+Campaign objective: Bring regular customers back at the right moment of the year.
+Marketing channel: Email and website banner
+
+Visual direction:
+- Present the product as the main subject.
+- Use a premium commercial photography style.
+- Create a visual atmosphere appropriate for the target audience.
+- Use realistic lighting and a clean, attractive composition.
+- Make the image suitable for a marketing campaign.
+- Do not invent product features or change the product's identity.
+- Do not add text, logos, prices, discounts, or promotional claims.
+- Square composition.
+",AI-generated concept image; verify product accuracy before publication.

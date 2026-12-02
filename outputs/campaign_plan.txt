@@ -1,0 +1,112 @@
+AI MARKETING ASSISTANT - CAMPAIGN PLAN
+Generated: 2026-11-01 03:10   Model: llama3.2:3b
+Campaign structure is rule-based. The text was written by an LLM and must be reviewed by a human.
+No performance figures are claimed. Success metrics describe what to MEASURE, not expected results.
+
+=== High Value Customers (713 customers) ===
+
+C01 - VIP Early Access
+Objective     : Reward top customers and increase repeat purchases of new products.
+Channel       : Email
+Mechanic      : Access to new arrivals before the public launch
+Metric to track: Share of targeted customers who purchase during the early-access window
+Subject       : Exclusive Access for Our Most Loyal Friends
+Headline      : Early Bird Alert: Be the First to Discover Our New Arrivals
+Body          : As one of our most valued customers, we're excited to invite you to an exclusive early access event. Before anyone else, get a sneak peek at our latest additions. Simply click the link below to start exploring and make your purchases. We can't wait to see what you think!
+Call to action: Shop New Arrivals Now
+
+C02 - Loyalty Tier Program
+Objective     : Build long-term loyalty by recognising cumulative spending.
+Channel       : Email and account page
+Mechanic      : Status tiers with perks that unlock as spending grows
+Metric to track: Number of customers who move up a tier
+Subject       : Reach New Heights with Our Loyalty Tier Program
+Headline      : Unlock Exclusive Perks as Your Spending Grows
+Body          : As a valued customer, you're already part of something special. Our Loyalty Tier Program recognizes and rewards your cumulative spending. As you reach new milestones, you'll unlock exciting perks and benefits tailored just for you. Explore your current status and discover how to elevate your shopping experience.
+Call to action: View My Current Status and Unlock Perks
+
+C03 - Refer-a-Business Program
+Objective     : Turn loyal customers into acquisition channels.
+Channel       : Email and social media
+Mechanic      : Invite loyal customers to recommend the store to others. Any referral reward must be defined and approved by the business.
+Metric to track: Number of new customers acquired through referral codes
+Subject       : Share the Good, Earn Nothing
+Headline      : Refer Friends and Help Us Grow Together
+Body          : As one of our loyal customers, we want to thank you for your continued support. We believe in the quality of our products and the great experience we provide. Now, we'd love for you to share that with others. If you know someone who would appreciate our products, simply recommend us to them. We're grateful for your trust and look forward to serving them too.
+Call to action: Refer a Friend Today
+
+=== At-Risk Customers (1622 customers) ===
+
+C04 - We Miss You Offer
+Objective     : Bring inactive customers back for one more purchase.
+Channel       : Email
+Mechanic      : Time-limited comeback incentive on the next order
+Metric to track: Reactivation rate: inactive customers who place an order during the campaign
+Subject       : We Miss You at Our Store
+Headline      : A Warm Welcome Back to Our Online Retailer
+Body          : We've noticed you haven't been shopping with us in a while, and we want you to know we miss you! We've got new products and great deals waiting for you. Browse our latest selection today and discover something new. Your next purchase will be on us!
+Call to action: Shop Now and Come Back to Us
+
+C05 - Tell Us What Went Wrong
+Objective     : Learn why customers stopped buying and show that we listen.
+Channel       : Email
+Mechanic      : Short survey, with a small thank-you for completing it
+Metric to track: Survey response rate and the most common reasons given
+Subject       : We Miss You, Can We Help?
+Headline      : What Made You Stop Shopping with Us?
+Body          : We've noticed you haven't made a purchase in a while. We want to hear from you. Can you please take 1 minute to help us understand what went wrong and how we can improve? Your feedback will help us better serve you in the future. Thank you for taking the time to share your thoughts.
+Call to action: Complete Our Quick Survey Now
+
+C06 - Reminder Ads
+Objective     : Re-engage lapsed customers outside their inbox.
+Channel       : Paid social media ads
+Mechanic      : Ads featuring products the customer bought before
+Metric to track: Click-through rate and returning-visitor rate from the ads
+Subject       : You May Have Missed Something Great
+Headline      : Your Favorite Products from Our Store
+Body          : We've got some new products that might remind you of the things you love. Browse our latest arrivals and see what's new.
+Call to action: Shop Now and Revisit Your Favorites
+
+=== Recent Customers (837 customers) ===
+
+C07 - Second Purchase Journey
+Objective     : Move new buyers from one order to a repeat order.
+Channel       : Automated email series
+Mechanic      : Three-message welcome sequence after the first order
+Metric to track: Share of recent customers who place a second order
+Subject       : Welcome to Your New Favorite Store!
+Headline      : Thanks for Your Recent Purchase, We're Glad You're Here
+Body          : We're thrilled that you've discovered us and that you've enjoyed your recent purchase. We hope it brought you joy and satisfaction. Our goal is to provide you with a great shopping experience, and we're committed to helping you find what you need. Take a look at our latest selection and discover new favorites.
+Call to action: Explore Our Store Now
+
+C08 - Gift Ideas & Inspiration Guide
+Objective     : Increase product discovery for customers who just joined.
+Channel       : Email and website content
+Mechanic      : Curated guide of popular and seasonal products
+Metric to track: Guide click-through rate and number of distinct products viewed
+Subject       : Discover Your New Favorites
+Headline      : Inspiring Gift Ideas to Make Your Life Easier
+Body          : Get ready to explore our curated selection of products to make your life simpler and more enjoyable. From thoughtful gifts to everyday essentials, our guide is here to help you discover new favorites. Browse our collection now and start finding what you need.
+Call to action: Shop Our Gift Guide Today
+
+=== Regular Customers (1166 customers) ===
+
+C09 - Smart Bundles
+Objective     : Increase basket size by combining products that fit together.
+Channel       : Email and product pages
+Mechanic      : Pre-built product bundles with a bundle price
+Metric to track: Average order value for orders containing a bundle
+Subject       : Discover Bundles Made for Each Other
+Headline      : Get the Best from Our Curated Product Bundles
+Body          : At our online store, we've put together bundles of products that complement each other perfectly. By combining these items, you can enhance your shopping experience and save time. Our bundles are carefully curated to ensure you get the most out of your purchase. Check out our latest bundles today!
+Call to action: Explore Now and Start Saving
+
+C10 - Seasonal Stock-Up Reminder
+Objective     : Bring regular customers back at the right moment of the year.
+Channel       : Email and website banner
+Mechanic      : Deadline-based reminder to order before the peak season
+Metric to track: Orders placed during the campaign window compared with the same customers' normal pace
+Subject       : Don't Forget Your Summer Essentials
+Headline      : Time to Stock Up for the Warm Months Ahead
+Body          : As the days get longer, it's time to refresh your essentials for the season. Our latest collection has just landed, featuring a range of must-have items to keep you comfortable and stylish. Order now to avoid sold-out situations and ensure a smooth summer. Don't miss out on our restocking schedule and start shopping today!
+Call to action: Shop Now and Get Ready for Summer
